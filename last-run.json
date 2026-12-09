@@ -1,0 +1,109 @@
+{
+  "startedAt": "2026-12-09T12:14:29.826Z",
+  "chainId": 44005,
+  "wallet": "0xb1bBDBF0e8Eb62c4FfE0bc5d5F256C499F7C372c",
+  "sessionId": "1",
+  "owner": "0x622dd7Baa91Ae9fE252BF65602132F8439b3a801",
+  "agent": "0x837ae615c0Cb3cc339238dBC004A0F38f9B850CD",
+  "merchant": "0x4a6DB8Ead33Ac4f1ea1d1bf10Eb8F4F3c41D54A5",
+  "steps": [
+    {
+      "label": "Fund agent transaction gas",
+      "status": "success",
+      "txHash": "0xeac99a35bdfc50cc2c0ef82d1fccb662d313bf83b2b1ec4da05d57d8aa051856",
+      "blockNumber": 5280665,
+      "explorer": "https://explorer-test.qday.info/tx/0xeac99a35bdfc50cc2c0ef82d1fccb662d313bf83b2b1ec4da05d57d8aa051856"
+    },
+    {
+      "label": "Payment 1: 1.5 tUSD8",
+      "status": "success",
+      "txHash": "0x03a109fdef8e71a3b7c9b1023bd2ffdb243c340a74559af4133b4ebabbb2b385",
+      "blockNumber": 5280667,
+      "explorer": "https://explorer-test.qday.info/tx/0x03a109fdef8e71a3b7c9b1023bd2ffdb243c340a74559af4133b4ebabbb2b385"
+    },
+    {
+      "label": "Reject 2.5 tUSD8 per-transaction limit",
+      "status": "expected-revert",
+      "reason": "PerTxLimitExceeded",
+      "txHash": "0x475408ae0b6bd4d0a3b341acb55d82859fa54ddf470f8715bcfcf49e2248eebf",
+      "blockNumber": 5280669,
+      "explorer": "https://explorer-test.qday.info/tx/0x475408ae0b6bd4d0a3b341acb55d82859fa54ddf470f8715bcfcf49e2248eebf"
+    },
+    {
+      "label": "Payment 2: 1.5 tUSD8",
+      "status": "success",
+      "txHash": "0xfe975c22f3fd605264d669796da5ced7d6f73a4d9aa8e64de7a894abc0834d17",
+      "blockNumber": 5280671,
+      "explorer": "https://explorer-test.qday.info/tx/0xfe975c22f3fd605264d669796da5ced7d6f73a4d9aa8e64de7a894abc0834d17"
+    },
+    {
+      "label": "Reject 0.1 tUSD8 daily limit",
+      "status": "expected-revert",
+      "reason": "DailyLimitExceeded",
+      "txHash": "0x2f9a374851b8f774d25675790eb2e142eddc9c6d99269809b5df426b002cbd85",
+      "blockNumber": 5280673,
+      "explorer": "https://explorer-test.qday.info/tx/0x2f9a374851b8f774d25675790eb2e142eddc9c6d99269809b5df426b002cbd85"
+    },
+    {
+      "label": "Owner revokes session",
+      "status": "success",
+      "txHash": "0xe4aaf42bfe2606088e97b1e12b7f8028cdbba249691b45a83c45d0ef7c6c2ae2",
+      "blockNumber": 5280676,
+      "explorer": "https://explorer-test.qday.info/tx/0xe4aaf42bfe2606088e97b1e12b7f8028cdbba249691b45a83c45d0ef7c6c2ae2"
+    },
+    {
+      "label": "Reject 0.1 tUSD8 revoked session",
+      "status": "expected-revert",
+      "reason": "SessionInactive",
+      "txHash": "0x25368201af87515b57a4ec758f08cf96545cd8affc6ac7cc927310c200e1f80b",
+      "blockNumber": 5280679,
+      "explorer": "https://explorer-test.qday.info/tx/0x25368201af87515b57a4ec758f08cf96545cd8affc6ac7cc927310c200e1f80b"
+    }
+  ],
+  "passed": true,
+  "initialBalances": {
+    "owner": {
+      "address": "0x622dd7Baa91Ae9fE252BF65602132F8439b3a801",
+      "tUSD8": "1.0",
+      "tQDAY": "0.998176532"
+    },
+    "agent": {
+      "address": "0x837ae615c0Cb3cc339238dBC004A0F38f9B850CD",
+      "tUSD8": "0.0",
+      "tQDAY": "0.0"
+    },
+    "merchant": {
+      "address": "0x4a6DB8Ead33Ac4f1ea1d1bf10Eb8F4F3c41D54A5",
+      "tUSD8": "0.0",
+      "tQDAY": "0.0"
+    },
+    "wallet": {
+      "address": "0xb1bBDBF0e8Eb62c4FfE0bc5d5F256C499F7C372c",
+      "tUSD8": "4.0",
+      "tQDAY": "0.0"
+    }
+  },
+  "finalBalances": {
+    "owner": {
+      "address": "0x622dd7Baa91Ae9fE252BF65602132F8439b3a801",
+      "tUSD8": "1.0",
+      "tQDAY": "0.995130391"
+    },
+    "agent": {
+      "address": "0x837ae615c0Cb3cc339238dBC004A0F38f9B850CD",
+      "tUSD8": "0.0",
+      "tQDAY": "0.002733969"
+    },
+    "merchant": {
+      "address": "0x4a6DB8Ead33Ac4f1ea1d1bf10Eb8F4F3c41D54A5",
+      "tUSD8": "3.0",
+      "tQDAY": "0.0"
+    },
+    "wallet": {
+      "address": "0xb1bBDBF0e8Eb62c4FfE0bc5d5F256C499F7C372c",
+      "tUSD8": "1.0",
+      "tQDAY": "0.0"
+    }
+  },
+  "finishedAt": "2026-12-09T12:14:48.885Z"
+}
