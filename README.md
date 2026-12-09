@@ -6,7 +6,7 @@ AI agents need payment authority for purchases and services. Giving an agent an 
 
 Built for Aevum Builder Challenge #1 on **QDay Aevum Testnet**, chain ID **44005**. Only test assets are used.
 
-- [Live read-only dashboard](https://xzx9990831-dev.github.io/aevum-agent-wallet/)
+- [Published Pages URL](https://xzx9990831-dev.github.io/aevum-agent-wallet/) currently inherits an account-level custom-domain redirect to an unrelated existing site. The Docker route below is provided for local hosting.
 - [Recorded real-chain demo](demo/last-run.json)
 - [Deployment manifest](deployments.json)
 
@@ -147,7 +147,7 @@ docker run --rm -p 8080:8080 agentguard
 
 The single HTML file uses ethers UMD from a pinned CDN version. It fetches `deployments.json` alongside the page, with embedded deployment constants as fallback for `file://`. HTTP serving also loads the recorded demo. Live RPC reads display session limits, expiry, status, today's spending, remaining daily allowance, wallet balance and Payment events with explorer links. The page requests no wallet connection.
 
-GitHub Pages serves the `gh-pages` branch. The branch contains the contents of `web/`, including public deployment and demo JSON.
+GitHub Pages successfully builds the `gh-pages` branch. The account-level custom domain redirects the project URL to `eggcloud.fun`, which serves an unrelated existing site. The public dashboard is therefore unavailable through this Pages URL. The delivery Mac has no Docker CLI. A GitHub Actions Docker-build workflow could not be published because the authenticated OAuth token lacks the `workflow` scope. Docker build is therefore unverified. The same Node static server was run locally and returned the AgentGuard HTML over HTTP. Browser visual inspection was unavailable because the browser access host could not be reached. The branch contains the contents of `web/`, including public deployment and demo JSON.
 
 ## Verification
 
