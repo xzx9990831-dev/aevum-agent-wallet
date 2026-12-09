@@ -1,0 +1,1 @@
+{"name":"aevum-agent-wallet","private":true,"type":"module","scripts":{"demo":"node demo/run-demo.mjs"},"dependencies":{"ethers":"^6.15.0"},"overrides":{"ws":"^8.23.0"}}

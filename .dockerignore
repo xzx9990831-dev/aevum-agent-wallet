@@ -1,0 +1,7 @@
+*
+!web/
+!web/**
+!deployments.json
+!demo/
+!demo/last-run.json
+!Dockerfile

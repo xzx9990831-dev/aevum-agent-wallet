@@ -1,0 +1,8 @@
+.env
+*wallet*.json
+*wallet*.txt
+broadcast/
+cache/
+out/
+lib/
+node_modules/

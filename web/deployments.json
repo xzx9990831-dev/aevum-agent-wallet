@@ -1,0 +1,21 @@
+{
+  "network": "QDay Aevum Testnet",
+  "chainId": 44005,
+  "rpc": "https://rpc-test.qday.info",
+  "explorer": "https://explorer-test.qday.info",
+  "token": "0x456569838f1d43009A91ebA4263147Afd7233483",
+  "tokenDecimals": 6,
+  "factory": "0xA227E70039A48CfDAA73dE6F479A1B41bbb2Bc0B",
+  "wallet": "0xb1bBDBF0e8Eb62c4FfE0bc5d5F256C499F7C372c",
+  "owner": "0x622dd7Baa91Ae9fE252BF65602132F8439b3a801",
+  "agent": "0x837ae615c0Cb3cc339238dBC004A0F38f9B850CD",
+  "sessionId": "1",
+  "expiry": 1799410431,
+  "deploymentBlock": 5280622,
+  "transactions": {
+    "factory": "0xd9fc3a6fd2d358bd653dcbc7032aa43a2bc546e4ce901181af551f06c28b325f",
+    "createWallet": "0x7e4501976be99d7ebf8f8b113176cbbb36f38ceb8b25e087dd67242278da848b",
+    "deposit": "0x99fef5863653898de688044138d4b91c70e050b8febe7199b89a62af3d50b56d",
+    "createSession": "0xf0a28fe136b65866e2dfba6911bc0b3e7b5afbdfc02a694dc51b83861ef5704b"
+  }
+}
